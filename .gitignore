@@ -1,0 +1,24 @@
+# OAuth credentials - KEEP PRIVATE!
+client_secrets.json
+token.json
+
+# State and logs
+.state/
+logs/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.env
+.venv
+venv/
+ENV/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
